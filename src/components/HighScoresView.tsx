@@ -106,6 +106,9 @@ export const HighScoresView: React.FC<HighScoresViewProps> = ({
           </div>
         )}
       </section>
+      {isEndScreen && (
+        <p className="text-center text-[11px] text-[#7C6899]/70">Made by Justin Bigham</p>
+      )}
     </div>
   );
 };
