@@ -2,6 +2,10 @@
 
 Stay on tour from **1965 to 1995** — trade goods on Shakedown Street, craft tie-dyes and hemp bracelets in interactive workshops, keep your van running through highway emergencies, and fill your stamp book and songbook with real historical setlists.
 
+## Live Music
+
+Use the in-game **Play random show** control to stream Grateful Dead concert tracks from the Internet Archive's Live Music Archive. Tracks continue through the selected show and then move on to another random show. Music starts only after you press play and has its own playback and volume controls, separate from the game's sound effects.
+
 ## Run Locally
 
 ```bash

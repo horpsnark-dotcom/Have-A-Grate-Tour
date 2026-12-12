@@ -23,6 +23,7 @@ import {
 } from './types/game';
 import { isMuted, playBustSound, playSaleChime, playShowChime, setMuted } from './utils/audio';
 import { CraftingModal } from './components/CraftingModal';
+import { ArchiveMusicPlayer } from './components/ArchiveMusicPlayer';
 import { StampBookView } from './components/StampBookView';
 import { SongbookView } from './components/SongbookView';
 import { HighScoresView } from './components/HighScoresView';
@@ -910,6 +911,8 @@ export default function App() {
             />
           </div>
         </div>
+
+        <ArchiveMusicPlayer />
 
         {tab === 'stamps' && <StampBookView stamps={game.stamps} />}
         {tab === 'songbook' && <SongbookView heard={game.heard} />}
